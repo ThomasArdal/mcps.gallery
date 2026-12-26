@@ -1,0 +1,15 @@
+name: NeoMundi Measurement
+summary: Request measurements for AI outputs and inspect structured signals and provenance through MCP
+description: |
+  The NeoMundi Measurement server lets compatible clients submit an existing AI answer or request a measured generation and inspect the resulting signals and their status.
+
+  The MIT-licensed connector runs locally and calls the NeoMundi API. A NeoMundi API key is required. The trial includes 500 observations.
+repoUrl: https://github.com/neomundi-io/neomundi-measurement-mcp
+homepageUrl: https://controltower.neomundi.io/welcome
+author: NeoMundi
+license: MIT
+language: JavaScript
+transports: [stdio]
+tags: [observability, monitoring, developer-tools]
+official: true
+featured: false
